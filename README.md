@@ -4,7 +4,7 @@ Projeto de modelagem dimensional (esquema estrela) para análise de professores,
 
 ## Diagrama do modelo
 
-![Diagrama do modelo estrela](diagrama_modelo.png)
+![Diagrama do modelo estrela](https://github.com/TiagoFerreirago/DIO_DESAFIO_POWERBI_SISTEMA_ENSINO/blob/main/MODELO_STAR.png)
 
 ## Estrutura
 
